@@ -1,0 +1,15 @@
+@import url("https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Jost", sans-serif;
+}
+
+/* Global reset for inputs */
+@layer base {
+  input,
+  select,
+  textarea {
+    @apply outline-none focus:outline-none focus:ring-0 focus:shadow-none;
+  }
+}
